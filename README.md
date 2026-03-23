@@ -1,7 +1,7 @@
 # AICTE Curriculum Management Portal
 
 A Unified Portal for AICTE to manage Model Curriculums and for Institutes to map their internal syllabus against them.
-
+Live Demo Link :  https://aicte-curriculamfrontend.vercel.app/
 ## 🚀 Key Features
 
 *   **Role-Based Access Control**:
