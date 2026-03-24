@@ -68,7 +68,7 @@ Live Demo Link :  https://aicte-curriculamfrontend.vercel.app/
 ### 2. Institute Workflow (University)
 *   **Login URL**: [http://localhost:5173/login](http://localhost:5173/login)
 *   **Credentials**:
-    *   **Register** a new account OR use existing testing account (e.g., `admin@lpu.in` / `Bhashkar2005@`).
+    *   **Register** a new account OR use existing testing account (e.g., `admin@lpu.in` / `monish2004@`).
 *   **Actions**:
     *   **Browse**: Click "Browse AICTE Curriculums".
     *   **Map**: Select a curriculum -> Click **"View Details"** -> Click **"Submit Mapping"**.
